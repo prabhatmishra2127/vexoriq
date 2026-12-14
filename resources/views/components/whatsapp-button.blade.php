@@ -1,4 +1,4 @@
-<div class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50">
+<div class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40">
     <a href="https://wa.me/919305032850?text=Hi%20Prabhat,%20I%20would%20like%20to%20discuss%20a%20project." 
        target="_blank" rel="noopener noreferrer"
        class="flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 bg-green-500 text-white rounded-full shadow-2xl hover:bg-green-600 hover:scale-110 transition-all duration-300 relative group"

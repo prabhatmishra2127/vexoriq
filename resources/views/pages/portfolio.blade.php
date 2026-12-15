@@ -4,12 +4,12 @@
 
 @section('content')
 <!-- Hero Section -->
-<section class="bg-primary text-white py-20 lg:py-32">
+<section class="bg-primary text-white pt-28 pb-16 sm:pt-32 sm:pb-20 lg:py-32">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold font-manrope leading-tight mb-6">
+        <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold font-manrope leading-tight mb-4 sm:mb-6">
             Real Projects. Real Solutions.
         </h1>
-        <p class="text-xl md:text-2xl text-slate-300 max-w-3xl mx-auto">
+        <p class="text-lg sm:text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto">
             A collection of websites, platforms, and systems designed to solve real business problems.
         </p>
     </div>
@@ -20,7 +20,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <!-- Filters -->
-        <div class="flex flex-wrap justify-center gap-3 mb-16">
+        <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10 sm:mb-16">
             @php
                 $filters = [
                     'all' => 'All Projects',
@@ -35,7 +35,7 @@
             @foreach($filters as $key => $label)
             <button @click="filter = '{{ $key }}'" 
                     :class="filter === '{{ $key }}' ? 'bg-primary text-white' : 'bg-white text-slate-600 hover:bg-slate-100 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'"
-                    class="px-6 py-2 rounded-full font-medium transition-colors border border-slate-200 dark:border-slate-700 shadow-sm">
+                    class="px-4 sm:px-6 py-2 text-sm sm:text-base rounded-full font-medium transition-colors border border-slate-200 dark:border-slate-700 shadow-sm">
                 {{ $label }}
             </button>
             @endforeach

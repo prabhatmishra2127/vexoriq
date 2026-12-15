@@ -1,7 +1,8 @@
 @props([
     'title',
     'benefits' => [],
-    'icon' => null
+    'icon' => null,
+    'href' => null
 ])
 
 <div class="relative group rounded-2xl sm:rounded-3xl bg-white dark:bg-slate-800 p-[1px] hover:-translate-y-1 transition-transform duration-300 shadow-sm hover:shadow-xl">
@@ -34,13 +35,15 @@
             @endforeach
         </ul>
         
-        <div class="mt-auto pt-6 border-t border-slate-100 dark:border-slate-700 flex items-center justify-between">
-            <a href="#" class="inline-flex items-center text-sm font-bold text-primary group-hover:text-secondary transition-colors">
-                Explore Service
+        <div class="mt-auto pt-6 border-t border-slate-100 dark:border-slate-700">
+            <a href="{{ $href ?? route('contact') }}" class="flex items-center justify-between group/link">
+                <span class="inline-flex items-center text-sm font-bold text-primary group-hover:text-secondary transition-colors">
+                    Explore Service
+                </span>
+                <span class="w-8 h-8 rounded-full bg-slate-50 dark:bg-slate-700/50 flex items-center justify-center text-slate-400 dark:text-slate-300 group-hover:bg-primary group-hover:text-white transition-all duration-300">
+                    <svg class="w-4 h-4 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </span>
             </a>
-            <div class="w-8 h-8 rounded-full bg-slate-50 dark:bg-slate-700/50 flex items-center justify-center text-slate-400 dark:text-slate-300 group-hover:bg-primary group-hover:text-white transition-all duration-300">
-                <svg class="w-4 h-4 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </div>
         </div>
     </div>
 </div>

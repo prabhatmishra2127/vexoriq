@@ -4,7 +4,7 @@
 @section('meta_description', 'Hire expert Laravel developers for custom web applications, APIs, and complex business software. We build scalable and secure Laravel solutions.')
 
 @section('content')
-<div class="pt-32 pb-20 bg-gray-50 dark:bg-gray-900 min-h-screen">
+<div class="pt-24 sm:pt-32 pb-16 sm:pb-20 bg-gray-50 dark:bg-gray-900 min-h-screen transition-colors duration-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <!-- Hero Section -->
@@ -20,7 +20,7 @@
                     We build high-performance, secure, and scalable web applications using the Laravel framework. From complex MVPs to enterprise-grade portals.
                 </p>
                 <div class="flex flex-wrap gap-4">
-                    <a href="{{ route('home') }}#contact" class="px-8 py-3 rounded-full bg-blue-600 text-white font-medium hover:bg-blue-700 transition-colors shadow-lg">
+                    <a href="{{ route('contact') }}" class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-blue-600 text-white font-medium hover:bg-blue-700 transition-colors shadow-lg">
                         Start Your Project
                     </a>
                     <a href="{{ route('portfolio') }}" class="px-8 py-3 rounded-full bg-white dark:bg-gray-800 text-gray-900 dark:text-white border border-gray-200 dark:border-gray-700 font-medium hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors shadow-sm">
@@ -86,7 +86,7 @@
             <div class="relative z-10">
                 <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Build Your Custom Application?</h2>
                 <p class="text-blue-100 text-lg mb-8 max-w-2xl mx-auto">Let's discuss your project requirements and see how our Laravel expertise can help you achieve your business goals.</p>
-                <a href="{{ route('home') }}#contact" class="inline-block px-8 py-3 rounded-full bg-white text-blue-600 font-bold hover:bg-gray-100 transition-colors shadow-lg">
+                <a href="{{ route('contact') }}" class="inline-block px-8 py-3 rounded-full bg-white text-blue-600 font-bold hover:bg-gray-100 transition-colors shadow-lg">
                     Schedule a Free Consultation
                 </a>
             </div>

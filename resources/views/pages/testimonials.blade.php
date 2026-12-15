@@ -4,7 +4,7 @@
 @section('meta_description', 'Read what our clients have to say about working with Trixoiq on their custom websites, web applications, and software systems.')
 
 @section('content')
-<div class="pt-32 pb-20 bg-gray-50 dark:bg-slate-900 min-h-screen transition-colors duration-200">
+<div class="pt-24 sm:pt-32 pb-16 sm:pb-20 bg-gray-50 dark:bg-slate-900 min-h-screen transition-colors duration-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <!-- Header -->

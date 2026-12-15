@@ -28,7 +28,7 @@
 
             <div class="flex flex-col lg:flex-row justify-between gap-8 lg:gap-4 relative z-10">
                 @foreach($steps as $index => $step)
-                <div class="relative flex lg:flex-col items-start lg:items-center group w-full lg:w-1/7">
+                <div class="relative flex lg:flex-col items-start lg:items-center group w-full lg:flex-1">
                     <!-- Node -->
                     <div class="flex-shrink-0 w-14 h-14 rounded-full bg-white dark:bg-slate-800 border-4 border-slate-100 dark:border-slate-700 flex items-center justify-center font-bold font-manrope text-slate-400 dark:text-slate-500 group-hover:border-secondary group-hover:text-secondary group-hover:bg-secondary/5 transition-all duration-300 z-10 shadow-sm">
                         {{ $step[0] }}

@@ -4,7 +4,7 @@
 @section('meta_description', 'Boost your sales and manage leads effectively with our custom CRM development services. Tailored to your unique business workflow.')
 
 @section('content')
-<div class="pt-32 pb-20 bg-gray-50 dark:bg-gray-900 min-h-screen">
+<div class="pt-24 sm:pt-32 pb-16 sm:pb-20 bg-gray-50 dark:bg-gray-900 min-h-screen transition-colors duration-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <!-- Hero Section -->
@@ -20,7 +20,7 @@
                     Stop forcing your business into off-the-shelf CRMs. We build custom Customer Relationship Management systems tailored perfectly to your unique sales process.
                 </p>
                 <div class="flex flex-wrap gap-4">
-                    <a href="{{ route('home') }}#contact" class="px-8 py-3 rounded-full bg-blue-600 text-white font-medium hover:bg-blue-700 transition-colors shadow-lg">
+                    <a href="{{ route('contact') }}" class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-blue-600 text-white font-medium hover:bg-blue-700 transition-colors shadow-lg">
                         Discuss Your CRM
                     </a>
                 </div>

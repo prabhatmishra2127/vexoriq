@@ -4,7 +4,7 @@
 @section('meta_description', 'Modernize your educational institution with our custom School Management Software. Track attendance, grades, fees, and communication in one portal.')
 
 @section('content')
-<div class="pt-32 pb-20 bg-gray-50 dark:bg-gray-900 min-h-screen">
+<div class="pt-24 sm:pt-32 pb-16 sm:pb-20 bg-gray-50 dark:bg-gray-900 min-h-screen transition-colors duration-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div class="text-center max-w-3xl mx-auto mb-16">
@@ -17,7 +17,7 @@
             <p class="text-xl text-gray-600 dark:text-gray-400 mb-8">
                 Bring administrators, teachers, students, and parents together in one secure, easy-to-use platform.
             </p>
-            <a href="{{ route('home') }}#contact" class="px-8 py-3 rounded-full bg-yellow-600 text-white font-medium hover:bg-yellow-700 transition-colors shadow-lg">
+            <a href="{{ route('contact') }}" class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-yellow-600 text-white font-medium hover:bg-yellow-700 transition-colors shadow-lg">
                 Request a Demo
             </a>
         </div>

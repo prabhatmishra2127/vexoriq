@@ -4,14 +4,14 @@
 @section('meta_description', 'Answer a few simple questions to instantly calculate a rough cost and timeline for your custom website, software, or web application project.')
 
 @section('content')
-<div class="pt-32 pb-20 bg-gray-50 dark:bg-slate-900 min-h-screen transition-colors duration-200">
+<div class="pt-24 sm:pt-32 pb-16 sm:pb-20 bg-gray-50 dark:bg-slate-900 min-h-screen transition-colors duration-200">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="text-center mb-12">
-            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 dark:text-white tracking-tight mb-4 transition-colors">
+        <div class="text-center mb-8 sm:mb-12">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 dark:text-white tracking-tight mb-4 transition-colors">
                 Get an Instant <span class="text-blue-600 dark:text-blue-400">Project Estimate</span>
             </h1>
-            <p class="text-xl text-gray-500 dark:text-gray-400 transition-colors">
+            <p class="text-base sm:text-xl text-gray-500 dark:text-gray-400 transition-colors">
                 Answer a few questions and receive a rough project cost estimate instantly.
             </p>
         </div>
@@ -23,11 +23,11 @@
                 <div class="bg-blue-600 h-2 transition-all duration-300" :style="'width: ' + ((step / 7) * 100) + '%'"></div>
             </div>
             
-            <div class="px-8 pt-8 md:px-12 md:pt-12 flex justify-between items-center" x-show="!showResult">
+            <div class="px-5 pt-6 sm:px-8 sm:pt-8 md:px-12 md:pt-12 flex justify-between items-center" x-show="!showResult">
                 <span class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider bg-gray-100 dark:bg-slate-700 px-3 py-1 rounded-full" x-text="'Step ' + step + ' of 7'"></span>
             </div>
 
-            <div class="px-8 pb-8 md:px-12 md:pb-12 pt-4">
+            <div class="px-5 pb-6 sm:px-8 sm:pb-8 md:px-12 md:pb-12 pt-4">
                 
                 <!-- Questionnaire Area -->
                 <div x-show="!showResult">

@@ -38,10 +38,13 @@
 <body class="bg-gray-50 dark:bg-slate-900 text-gray-900 dark:text-gray-100 font-sans antialiased transition-colors duration-200" x-data="{ sidebarOpen: false }">
     <div class="flex h-screen overflow-hidden">
 
+        <!-- Mobile Sidebar Backdrop -->
+        <div x-show="sidebarOpen" @click="sidebarOpen = false" class="fixed inset-0 z-20 bg-slate-950/50 lg:hidden" style="display: none;"></div>
+
         <!-- Sidebar -->
         <div :class="sidebarOpen ? 'translate-x-0' : '-translate-x-full'" class="fixed inset-y-0 left-0 z-30 w-64 bg-slate-900 text-white transition duration-300 transform lg:translate-x-0 lg:static lg:inset-auto">
             <div class="flex items-center justify-center h-20 border-b border-slate-800">
-                <div class="text-2xl font-bold tracking-tight">Biz<span class="text-blue-500">woke</span><span class="text-xs text-slate-400 ml-1">Admin</span></div>
+                <a href="{{ route('dashboard') }}" class="text-2xl font-extrabold tracking-tighter text-white">TRIXO<span class="text-blue-500">IQ</span><span class="text-xs font-semibold tracking-normal text-slate-400 ml-1.5">Admin</span></a>
             </div>
 
             <nav class="mt-5 px-4 space-y-2">

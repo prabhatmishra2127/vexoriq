@@ -5,7 +5,7 @@
             <!-- Left Side: Image & Metrics -->
             <div class="mb-12 lg:mb-0 relative">
                 <div class="absolute inset-0 bg-primary/10 -translate-x-3 translate-y-3 sm:-translate-x-4 sm:translate-y-4 rounded-2xl sm:rounded-3xl"></div>
-                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Prabhat Mishra - Agency" class="relative rounded-2xl sm:rounded-3xl shadow-2xl w-full object-cover h-[340px] sm:h-[450px] lg:h-[500px]">
+                <img src="{{ asset('images/prabhat-mishra.jpg') }}" alt="Prabhat Mishra - Agency Leader" class="relative rounded-2xl sm:rounded-3xl shadow-2xl w-full object-cover object-top h-[360px] sm:h-[460px] lg:h-[520px]">
                 
                 <!-- Metrics Card Overlapping -->
                 <div class="relative sm:absolute -mt-10 sm:mt-0 sm:-bottom-8 sm:-right-4 lg:-right-8 bg-white dark:bg-slate-900 rounded-2xl shadow-xl p-4 sm:p-6 border border-slate-100 dark:border-slate-800 flex flex-wrap gap-4 sm:gap-8 justify-around sm:justify-center max-w-[92%] sm:max-w-none mx-auto sm:mx-0 z-20">

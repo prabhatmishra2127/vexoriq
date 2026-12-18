@@ -1,4 +1,4 @@
-<section class="pt-8 pb-16 sm:pt-12 sm:pb-20 bg-slate-50 dark:bg-slate-900 transition-colors duration-200 relative" id="services">
+<section class="pt-8 pb-10 sm:pt-12 sm:pb-12 bg-slate-50 dark:bg-slate-900 transition-colors duration-200 relative" id="services">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-16">
             <div class="max-w-2xl">

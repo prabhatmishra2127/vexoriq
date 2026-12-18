@@ -1,4 +1,4 @@
-<section class="py-16 sm:py-24 bg-white dark:bg-slate-950 transition-colors duration-200 relative overflow-hidden" id="about">
+<section class="pt-10 pb-16 sm:pt-12 sm:pb-20 bg-white dark:bg-slate-950 transition-colors duration-200 relative overflow-hidden" id="about">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
             

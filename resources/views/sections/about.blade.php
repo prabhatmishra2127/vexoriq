@@ -3,12 +3,12 @@
         <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
             
             <!-- Left Side: Image & Metrics -->
-            <div class="mb-12 lg:mb-0 relative">
+            <div class="mb-12 lg:mb-0 relative max-w-[290px] sm:max-w-[350px] lg:max-w-[380px] mx-auto">
                 <div class="absolute inset-0 bg-primary/10 -translate-x-3 translate-y-3 sm:-translate-x-4 sm:translate-y-4 rounded-2xl sm:rounded-3xl"></div>
-                <img src="{{ asset('images/prabhat-mishra.jpg') }}" alt="Prabhat Mishra - Agency Leader" class="relative rounded-2xl sm:rounded-3xl shadow-2xl w-full object-cover object-top h-[360px] sm:h-[460px] lg:h-[520px]">
+                <img src="{{ asset('images/prabhat-mishra.jpg') }}" alt="Prabhat Mishra - Agency Leader" class="relative rounded-2xl sm:rounded-3xl shadow-2xl w-full object-cover object-top h-[300px] sm:h-[360px] lg:h-[400px]">
                 
                 <!-- Metrics Card Overlapping -->
-                <div class="relative sm:absolute -mt-10 sm:mt-0 sm:-bottom-8 sm:-right-4 lg:-right-8 bg-white dark:bg-slate-900 rounded-2xl shadow-xl p-4 sm:p-6 border border-slate-100 dark:border-slate-800 flex flex-wrap gap-4 sm:gap-8 justify-around sm:justify-center max-w-[92%] sm:max-w-none mx-auto sm:mx-0 z-20">
+                <div class="relative sm:absolute -mt-8 sm:mt-0 sm:-bottom-6 sm:-right-6 bg-white dark:bg-slate-900 rounded-2xl shadow-xl p-3.5 sm:p-5 border border-slate-100 dark:border-slate-800 flex flex-wrap gap-4 sm:gap-6 justify-around sm:justify-center max-w-[92%] sm:max-w-none mx-auto sm:mx-0 z-20">
                     <div>
                         <div class="text-2xl sm:text-3xl font-extrabold text-primary font-manrope">50+</div>
                         <div class="text-[10px] sm:text-xs text-slate-500 dark:text-slate-400 font-semibold uppercase tracking-wider mt-1">Projects<br>Delivered</div>

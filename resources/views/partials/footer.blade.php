@@ -1,12 +1,12 @@
 <!-- Premium Mobile-First Footer Component -->
-<footer class="bg-slate-900 text-slate-300 pt-10 pb-8 sm:pt-14 sm:pb-10 border-t border-slate-800 transition-colors relative overflow-hidden">
+<footer class="bg-slate-900 text-slate-300 pt-6 pb-5 sm:pt-8 sm:pb-6 border-t border-slate-800 transition-colors relative overflow-hidden">
     <!-- Subtle gradient accent line -->
     <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-px bg-gradient-to-r from-transparent via-blue-500/50 to-transparent"></div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <!-- Top Section: Brand + Status + Fast Contact -->
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-slate-800/80">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 border-b border-slate-800/80">
             <div>
                 <a href="{{ route('home') }}" class="inline-flex flex-col w-fit group">
                     <span class="text-2xl font-extrabold tracking-tighter leading-none text-white">
@@ -47,14 +47,14 @@
         </div>
 
         <!-- Links Grid: 2 Columns on Mobile, 4 Columns on Desktop -->
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 py-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 py-5">
             
             <!-- Column 1: Services -->
             <div>
-                <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-3 flex items-center gap-1.5">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-2.5 flex items-center gap-1.5">
                     <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Services
                 </h4>
-                <ul class="space-y-2 text-xs sm:text-sm text-slate-400">
+                <ul class="space-y-1.5 text-xs sm:text-sm text-slate-400">
                     <li><a href="{{ route('services.laravel') }}" class="hover:text-blue-400 transition-colors">Laravel Web Apps</a></li>
                     <li><a href="{{ route('services.crm') }}" class="hover:text-blue-400 transition-colors">Custom CRM Systems</a></li>
                     <li><a href="{{ route('services.erp') }}" class="hover:text-blue-400 transition-colors">ERP Solutions</a></li>
@@ -65,10 +65,10 @@
 
             <!-- Column 2: Company -->
             <div>
-                <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-3 flex items-center gap-1.5">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-2.5 flex items-center gap-1.5">
                     <span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span> Company
                 </h4>
-                <ul class="space-y-2 text-xs sm:text-sm text-slate-400">
+                <ul class="space-y-1.5 text-xs sm:text-sm text-slate-400">
                     <li><a href="{{ route('home') }}#about" class="hover:text-blue-400 transition-colors">About Agency</a></li>
                     <li><a href="{{ route('portfolio') }}" class="hover:text-blue-400 transition-colors">Case Studies</a></li>
                     <li><a href="{{ route('estimator') }}" class="hover:text-blue-400 transition-colors">Cost Estimator</a></li>
@@ -79,7 +79,7 @@
 
             <!-- Column 3: Core Tech Stack -->
             <div>
-                <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-3 flex items-center gap-1.5">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-2.5 flex items-center gap-1.5">
                     <span class="w-1.5 h-1.5 rounded-full bg-purple-500"></span> Core Stack
                 </h4>
                 <div class="flex flex-wrap gap-1.5 text-[11px] text-slate-300">
@@ -93,12 +93,12 @@
             </div>
 
             <!-- Column 4: Quick Project CTA Box -->
-            <div class="col-span-2 md:col-span-1 bg-slate-800/60 rounded-xl p-4 border border-slate-700/50">
-                <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-1.5">Have a Project?</h4>
-                <p class="text-slate-400 text-xs mb-3 leading-relaxed">
+            <div class="col-span-2 md:col-span-1 bg-slate-800/60 rounded-xl p-3.5 border border-slate-700/50">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-1">Have a Project?</h4>
+                <p class="text-slate-400 text-xs mb-2.5 leading-relaxed">
                     Let's discuss how we can build your scalable web solution.
                 </p>
-                <a href="{{ route('contact') }}" class="inline-flex items-center justify-center w-full py-2.5 px-3 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold shadow-md transition-all">
+                <a href="{{ route('contact') }}" class="inline-flex items-center justify-center w-full py-2 px-3 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold shadow-md transition-all">
                     Start a Project &rarr;
                 </a>
             </div>
@@ -106,7 +106,7 @@
         </div>
 
         <!-- Bottom Bar: Copyright + Back to Top + Admin -->
-        <div class="border-t border-slate-800/80 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-3">
+        <div class="border-t border-slate-800/80 pt-4 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
             <div>
                 &copy; {{ date('Y') }} Trixoiq. All rights reserved.
             </div>

@@ -77,9 +77,9 @@
 
                 <!-- Clean Image Card -->
                 <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900">
-                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=900&q=80" 
+                    <img src="{{ asset('images/hero-banner.jpg') }}" 
                          alt="Trixoiq - Web Development & Modern Software Solutions" 
-                         class="w-full h-[240px] sm:h-[380px] lg:h-[480px] object-cover object-center transform hover:scale-105 transition-transform duration-700"
+                         class="w-full aspect-video object-cover object-center transform hover:scale-105 transition-transform duration-700"
                          loading="eager">
                 </div>
             </div>

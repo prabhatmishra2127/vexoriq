@@ -10,7 +10,7 @@
                 <!-- Metrics Card Overlapping -->
                 <div class="relative sm:absolute -mt-8 sm:mt-0 sm:-bottom-6 sm:-right-6 bg-white dark:bg-slate-900 rounded-2xl shadow-xl p-3.5 sm:p-5 border border-slate-100 dark:border-slate-800 flex flex-wrap gap-4 sm:gap-6 justify-around sm:justify-center max-w-[92%] sm:max-w-none mx-auto sm:mx-0 z-20">
                     <div>
-                        <div class="text-2xl sm:text-3xl font-extrabold text-primary font-manrope">50+</div>
+                        <div class="text-2xl sm:text-3xl font-extrabold text-primary font-manrope">6+</div>
                         <div class="text-[10px] sm:text-xs text-slate-500 dark:text-slate-400 font-semibold uppercase tracking-wider mt-1">Projects<br>Delivered</div>
                     </div>
                     <div>

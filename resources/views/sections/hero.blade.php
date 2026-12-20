@@ -1,4 +1,4 @@
-<section class="relative overflow-hidden pt-24 pb-12 sm:pt-28 sm:pb-16 lg:pt-32 lg:pb-16 lg:min-h-[600px] flex items-center bg-slate-50 dark:bg-slate-950 transition-colors duration-200">
+<section class="relative overflow-hidden pt-24 pb-12 sm:pt-28 sm:pb-16 lg:pt-32 lg:pb-16 lg:min-h-[540px] flex items-center bg-slate-50 dark:bg-slate-950 transition-colors duration-200">
     <!-- Full-Width Hero Banner Image Background -->
     <div class="absolute inset-0 z-0 pointer-events-none">
         <img src="{{ asset('images/hero-banner.jpg') }}"
@@ -49,7 +49,7 @@
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 pt-6 border-t border-slate-300/70 dark:border-slate-700/70" id="stats-container">
                 <div>
                     <div class="text-2xl sm:text-3xl font-bold font-manrope text-dark dark:text-white flex items-baseline justify-center lg:justify-start">
-                        <span class="counter" data-target="20">0</span><span class="text-primary">+</span>
+                        <span class="counter" data-target="6">0</span><span class="text-primary">+</span>
                     </div>
                     <div class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 font-medium mt-1">Projects</div>
                 </div>

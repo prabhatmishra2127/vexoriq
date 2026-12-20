@@ -3,7 +3,7 @@
         <div class="text-center max-w-4xl mx-auto mb-10 sm:mb-16">
             <span class="text-primary font-semibold tracking-wider uppercase text-xs sm:text-sm">The Transformation</span>
             <h2 class="mt-2.5 sm:mt-3 text-2xl sm:text-4xl font-bold font-manrope text-dark dark:text-white">Why You Need a Technical Partner</h2>
-            <p class="mt-3 sm:mt-4 text-slate-600 dark:text-slate-400 text-sm sm:text-lg">Fast websites and clean systems that make daily work easier.</p>
+            <p class="mt-3 sm:mt-4 text-slate-600 dark:text-slate-400 text-sm sm:text-lg">Simple systems that save time and help you grow.</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 max-w-5xl mx-auto">

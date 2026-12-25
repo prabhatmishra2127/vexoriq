@@ -25,7 +25,17 @@
 
     <!-- Services Pages -->
     <url>
-        <loc>{{ route('services.laravel') }}</loc>
+        <loc>{{ route('services.index') }}</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.95</priority>
+    </url>
+    <url>
+        <loc>{{ route('services.business-website') }}</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>{{ route('services.school-management') }}</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
@@ -40,12 +50,17 @@
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>{{ route('services.business-website') }}</loc>
+        <loc>{{ route('services.saas') }}</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>{{ route('services.school-management') }}</loc>
+        <loc>{{ route('services.website-optimization') }}</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>{{ route('services.laravel') }}</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>

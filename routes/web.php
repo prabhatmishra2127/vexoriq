@@ -17,11 +17,14 @@ Route::get('/blog/category/{slug}', [\App\Http\Controllers\BlogController::class
 Route::get('/blog/{slug}', [\App\Http\Controllers\BlogController::class, 'show'])->name('blog.show');
 
 // Public SEO Services Pages
-Route::get('/services/laravel-development', function() { return view('pages.services.laravel'); })->name('services.laravel');
-Route::get('/services/crm-development', function() { return view('pages.services.crm'); })->name('services.crm');
-Route::get('/services/erp-development', function() { return view('pages.services.erp'); })->name('services.erp');
-Route::get('/services/business-website-development', function() { return view('pages.services.business-website'); })->name('services.business-website');
-Route::get('/services/school-management-software', function() { return view('pages.services.school-management'); })->name('services.school-management');
+Route::get('/services', [PageController::class, 'services'])->name('services.index');
+Route::get('/services/laravel-development', [PageController::class, 'serviceLaravel'])->name('services.laravel');
+Route::get('/services/crm-development', [PageController::class, 'serviceCrm'])->name('services.crm');
+Route::get('/services/erp-development', [PageController::class, 'serviceErp'])->name('services.erp');
+Route::get('/services/business-website-development', [PageController::class, 'serviceBusinessWebsite'])->name('services.business-website');
+Route::get('/services/school-management-software', [PageController::class, 'serviceSchoolManagement'])->name('services.school-management');
+Route::get('/services/saas-development', [PageController::class, 'serviceSaas'])->name('services.saas');
+Route::get('/services/website-optimization', [PageController::class, 'serviceWebsiteOptimization'])->name('services.website-optimization');
 
 Route::get('/about', [PageController::class, 'about'])->name('about');
 Route::get('/portfolio', [PageController::class, 'portfolio'])->name('portfolio');

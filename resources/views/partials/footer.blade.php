@@ -52,14 +52,18 @@
             <!-- Column 1: Services -->
             <div>
                 <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-2.5 flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Services
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+                    <a href="{{ route('services.index') }}" class="hover:text-blue-400 transition-colors">Services</a>
                 </h4>
                 <ul class="space-y-1.5 text-xs sm:text-sm text-slate-400">
-                    <li><a href="{{ route('services.laravel') }}" class="hover:text-blue-400 transition-colors">Laravel Web Apps</a></li>
-                    <li><a href="{{ route('services.crm') }}" class="hover:text-blue-400 transition-colors">Custom CRM Systems</a></li>
-                    <li><a href="{{ route('services.erp') }}" class="hover:text-blue-400 transition-colors">ERP Solutions</a></li>
+                    <li><a href="{{ route('services.index') }}" class="hover:text-blue-400 transition-colors font-medium text-slate-300">All Services</a></li>
                     <li><a href="{{ route('services.business-website') }}" class="hover:text-blue-400 transition-colors">Corporate Websites</a></li>
                     <li><a href="{{ route('services.school-management') }}" class="hover:text-blue-400 transition-colors">School Management</a></li>
+                    <li><a href="{{ route('services.crm') }}" class="hover:text-blue-400 transition-colors">Custom CRM Systems</a></li>
+                    <li><a href="{{ route('services.erp') }}" class="hover:text-blue-400 transition-colors">ERP Solutions</a></li>
+                    <li><a href="{{ route('services.saas') }}" class="hover:text-blue-400 transition-colors">SaaS Development</a></li>
+                    <li><a href="{{ route('services.website-optimization') }}" class="hover:text-blue-400 transition-colors">Website Optimization</a></li>
+                    <li><a href="{{ route('services.laravel') }}" class="hover:text-blue-400 transition-colors">Laravel Web Apps</a></li>
                 </ul>
             </div>
 

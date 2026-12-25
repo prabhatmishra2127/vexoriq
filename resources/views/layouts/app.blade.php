@@ -71,45 +71,6 @@
         <!-- Footer -->
         @include('partials.footer')
 
-        <!-- Dark Mode Toggle Logic -->
-        <script>
-            // Desktop
-            var themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
-            var themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
-            var themeToggleBtn = document.getElementById('theme-toggle');
-
-            // Mobile
-            var themeToggleDarkIconMobile = document.getElementById('theme-toggle-dark-icon-mobile');
-            var themeToggleLightIconMobile = document.getElementById('theme-toggle-light-icon-mobile');
-            var themeToggleBtnMobile = document.getElementById('theme-toggle-mobile');
-
-            // Initialize icons based on theme
-            if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-                if(themeToggleLightIcon) themeToggleLightIcon.classList.remove('hidden');
-                if(themeToggleLightIconMobile) themeToggleLightIconMobile.classList.remove('hidden');
-            } else {
-                if(themeToggleDarkIcon) themeToggleDarkIcon.classList.remove('hidden');
-                if(themeToggleDarkIconMobile) themeToggleDarkIconMobile.classList.remove('hidden');
-            }
-
-            function toggleTheme() {
-                if(themeToggleDarkIcon) themeToggleDarkIcon.classList.toggle('hidden');
-                if(themeToggleLightIcon) themeToggleLightIcon.classList.toggle('hidden');
-                if(themeToggleDarkIconMobile) themeToggleDarkIconMobile.classList.toggle('hidden');
-                if(themeToggleLightIconMobile) themeToggleLightIconMobile.classList.toggle('hidden');
-
-                if (localStorage.theme === 'dark') {
-                    document.documentElement.classList.remove('dark');
-                    localStorage.theme = 'light';
-                } else {
-                    document.documentElement.classList.add('dark');
-                    localStorage.theme = 'dark';
-                }
-            }
-
-            if(themeToggleBtn) themeToggleBtn.addEventListener('click', toggleTheme);
-            if(themeToggleBtnMobile) themeToggleBtnMobile.addEventListener('click', toggleTheme);
-        </script>
         
         <x-whatsapp-button />
     </body>

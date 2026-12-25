@@ -20,11 +20,13 @@ Route::get('/blog/{slug}', [\App\Http\Controllers\BlogController::class, 'show']
 Route::get('/services', [PageController::class, 'services'])->name('services.index');
 Route::get('/services/laravel-development', [PageController::class, 'serviceLaravel'])->name('services.laravel');
 Route::get('/services/crm-development', [PageController::class, 'serviceCrm'])->name('services.crm');
-Route::get('/services/erp-development', [PageController::class, 'serviceErp'])->name('services.erp');
+Route::permanentRedirect('/services/erp-development', '/services/seo-services');
+Route::get('/services/seo-services', [PageController::class, 'serviceSeo'])->name('services.seo');
 Route::get('/services/business-website-development', [PageController::class, 'serviceBusinessWebsite'])->name('services.business-website');
 Route::get('/services/school-management-software', [PageController::class, 'serviceSchoolManagement'])->name('services.school-management');
-Route::get('/services/saas-development', [PageController::class, 'serviceSaas'])->name('services.saas');
+Route::permanentRedirect('/services/saas-development', '/services');
 Route::get('/services/website-optimization', [PageController::class, 'serviceWebsiteOptimization'])->name('services.website-optimization');
+Route::get('/services/app-development', [PageController::class, 'serviceApp'])->name('services.app-development');
 
 Route::get('/about', [PageController::class, 'about'])->name('about');
 Route::get('/portfolio', [PageController::class, 'portfolio'])->name('portfolio');

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'School Management Software | Educational ERP - Trixoiq')
+@section('title', 'School Management System - Trixoiq')
 @section('meta_description', 'Modernize your educational institution with our custom School Management Software. Track attendance, grades, fees, and communication in one portal.')
 
 @section('content')
@@ -22,7 +22,7 @@
                     Bring administrators, teachers, students, and parents together in one secure, easy-to-use platform.
                 </p>
                 <div class="flex flex-wrap gap-4">
-                    <a href="{{ route('contact') }}" class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-white font-semibold hover:bg-blue-700 transition-colors shadow-lg">
+                    <a href="{{ route('contact', ['service' => 'school-management']) }}" class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-white font-semibold hover:bg-blue-700 transition-colors shadow-lg">
                         Request a Demo
                     </a>
                     <a href="{{ route('portfolio') }}" class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-white dark:bg-slate-800 text-dark dark:text-white border border-slate-200 dark:border-slate-700 font-semibold hover:border-primary hover:text-primary transition-colors shadow-sm">

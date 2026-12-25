@@ -23,19 +23,53 @@
         </div>
 
         <!-- Alpine.js Carousel -->
-        <div x-data="{ 
-                activeSlide: 0, 
-                slides: {{ $featuredTestimonials->count() }}, 
-                next() { this.activeSlide = this.activeSlide === this.slides - 1 ? 0 : this.activeSlide + 1 },
-                prev() { this.activeSlide = this.activeSlide === 0 ? this.slides - 1 : this.activeSlide - 1 } 
-            }" 
+        <div x-data="{
+                activeSlide: 0,
+                slides: {{ $featuredTestimonials->count() }},
+                hovering: false,
+                timer: null,
+                touch: null,
+                init() {
+                    this.hovering = window.matchMedia('(hover: hover)').matches && this.$el.matches(':hover')
+                    this.schedule()
+                },
+                schedule() {
+                    clearTimeout(this.timer)
+                    if (this.slides > 1 && !document.hidden && !this.hovering && !this.touch) {
+                        this.timer = setTimeout(() => this.next(), 3000)
+                    }
+                },
+                destroy() { clearTimeout(this.timer) },
+                goTo(index) {
+                    this.activeSlide = (index + this.slides) % this.slides
+                    this.schedule()
+                },
+                next() { this.goTo(this.activeSlide + 1) },
+                prev() { this.goTo(this.activeSlide - 1) },
+                swipe(end) {
+                    if (!this.touch) return
+                    const dx = end.clientX - this.touch.clientX
+                    const dy = end.clientY - this.touch.clientY
+                    this.touch = null
+                    if (Math.abs(dx) > Math.max(45, Math.abs(dy))) {
+                        dx < 0 ? this.next() : this.prev()
+                    } else {
+                        this.schedule()
+                    }
+                }
+            }"
+            @pointerenter="if ($event.pointerType === 'mouse') { hovering = true; schedule() }"
+            @pointerleave="if ($event.pointerType === 'mouse') { hovering = false; schedule() }"
+            @visibilitychange.document="schedule()"
+            @keydown.left.prevent="prev()" @keydown.right.prevent="next()"
+            role="region" aria-roledescription="carousel" aria-label="Client stories"
             class="relative max-w-5xl mx-auto">
-            
             <!-- Slides Container -->
-            <div class="relative overflow-hidden rounded-2xl shadow-xl bg-white dark:bg-slate-800 border border-gray-100 dark:border-slate-700">
+            <div @touchstart.passive="touch = $event.touches[0]; schedule()" @touchcancel="touch = null; schedule()" @touchend="swipe($event.changedTouches[0])"
+                 class="relative overflow-hidden rounded-2xl shadow-xl bg-white dark:bg-slate-800 border border-gray-100 dark:border-slate-700">
                 <div class="flex transition-transform duration-500 ease-in-out" :style="'transform: translateX(-' + (activeSlide * 100) + '%)'">
                     @foreach($featuredTestimonials as $testimonial)
-                    <div class="w-full flex-shrink-0">
+                    <div class="w-full flex-shrink-0" :aria-hidden="activeSlide !== {{ $loop->index }}">
                         <div class="p-5 sm:p-10 md:p-16 flex flex-col md:flex-row items-center gap-6 sm:gap-10 text-center md:text-left">
                             <!-- Image -->
                             <div class="w-20 h-20 sm:w-32 sm:h-32 md:w-48 md:h-48 flex-shrink-0 relative">
@@ -80,6 +114,7 @@
                 </div>
             </div>
 
+            @if($featuredTestimonials->count() > 1)
             <!-- Controls -->
             <button @click="prev()" aria-label="Previous testimonial" class="absolute left-1 sm:left-0 top-1/2 -translate-y-1/2 sm:-translate-x-4 md:-translate-x-6 w-9 h-9 sm:w-12 sm:h-12 bg-white/90 dark:bg-slate-800/90 backdrop-blur-sm rounded-full shadow-lg border border-gray-100 dark:border-slate-700 flex items-center justify-center text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors z-10 focus:outline-none focus:ring-2 focus:ring-blue-500">
                 <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
@@ -89,14 +124,16 @@
             </button>
 
             <!-- Dots -->
-            <div class="flex justify-center mt-8 space-x-2">
+            <div class="flex items-center justify-center mt-8 space-x-2">
                 <template x-for="i in slides" :key="i">
-                    <button @click="activeSlide = i - 1" 
-                            class="w-3 h-3 rounded-full transition-all duration-300 focus:outline-none"
-                            :class="activeSlide === i - 1 ? 'bg-blue-600 w-8' : 'bg-gray-300 dark:bg-slate-600 hover:bg-gray-400 dark:hover:bg-slate-500'"></button>
+                    <button @click="goTo(i - 1)" :aria-label="`Show story ${i}`"
+                            class="h-3 rounded-full transition-all duration-300"
+                            :class="activeSlide === i - 1 ? 'bg-blue-600 w-8' : 'w-3 bg-gray-300 dark:bg-slate-600 hover:bg-gray-400 dark:hover:bg-slate-500'"></button>
                 </template>
             </div>
             
+            @endif
+
             <div class="text-center mt-10">
                 @php
                     $totalTestimonialsCount = \Illuminate\Support\Facades\Cache::remember('total_testimonials_count', 3600, function() {

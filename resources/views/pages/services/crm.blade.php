@@ -22,7 +22,7 @@
                     Stop forcing your business into off-the-shelf CRMs. We build custom Customer Relationship Management systems tailored perfectly to your unique sales process.
                 </p>
                 <div class="flex flex-wrap gap-4">
-                    <a href="{{ route('contact') }}" class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-white font-semibold hover:bg-blue-700 transition-colors shadow-lg">
+                    <a href="{{ route('contact', ['service' => 'crm']) }}" class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-white font-semibold hover:bg-blue-700 transition-colors shadow-lg">
                         Discuss Your CRM
                     </a>
                     <a href="{{ route('portfolio') }}" class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-white dark:bg-slate-800 text-dark dark:text-white border border-slate-200 dark:border-slate-700 font-semibold hover:border-primary hover:text-primary transition-colors shadow-sm">
@@ -50,7 +50,7 @@
                             <div class="w-10 h-10 rounded-full bg-indigo-100 dark:bg-indigo-900/30 flex items-center justify-center text-indigo-600 dark:text-indigo-400 font-bold">G</div>
                             <div class="flex-1">
                                 <h4 class="text-sm font-bold text-dark dark:text-white">Global Tech</h4>
-                                <p class="text-xs text-slate-500 dark:text-slate-400">SaaS Implementation</p>
+                                <p class="text-xs text-slate-500 dark:text-slate-400">CRM Implementation</p>
                             </div>
                             <div class="px-2.5 py-1 bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-500 text-xs font-semibold rounded-full">Negotiation</div>
                         </div>

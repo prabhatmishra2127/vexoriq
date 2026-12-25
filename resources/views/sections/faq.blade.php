@@ -17,7 +17,7 @@
                 $faqs = [
                     [
                         'q' => 'How long does development typically take?',
-                        'a' => 'A standard business website takes 2-4 weeks. An e-commerce platform takes 4-6 weeks, and custom software or SaaS products typically take 8-12 weeks from planning to launch.'
+                        'a' => 'A standard business website takes 2-4 weeks. An e-commerce platform takes 4-6 weeks, and custom software projects typically take 8-12 weeks from planning to launch.'
                     ],
                     [
                         'q' => 'Will I be able to update the website myself?',

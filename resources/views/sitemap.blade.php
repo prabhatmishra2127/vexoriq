@@ -30,41 +30,17 @@
         <priority>0.95</priority>
     </url>
     <url>
-        <loc>{{ route('services.business-website') }}</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-    <url>
-        <loc>{{ route('services.school-management') }}</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-    <url>
-        <loc>{{ route('services.crm') }}</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-    <url>
-        <loc>{{ route('services.erp') }}</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-    <url>
-        <loc>{{ route('services.saas') }}</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-    <url>
-        <loc>{{ route('services.website-optimization') }}</loc>
-        <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-    <url>
         <loc>{{ route('services.laravel') }}</loc>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
     </url>
-
+    @foreach(config('offerings') as $service)
+    <url>
+        <loc>{{ route($service['route']) }}</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    @endforeach
     <!-- Blog Pages -->
     <url>
         <loc>{{ route('blog.index') }}</loc>

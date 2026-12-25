@@ -5,6 +5,7 @@
 @section('content')
     @include('sections.hero')
     @include('sections.problem_solution')
+    @include('sections.services')
     @include('sections.about')
     @include('sections.why_choose_me')
     @include('sections.process')

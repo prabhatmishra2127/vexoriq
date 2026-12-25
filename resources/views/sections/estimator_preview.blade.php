@@ -17,7 +17,7 @@
                     How much will your project cost?
                 </h2>
                 <p class="text-blue-100 text-base sm:text-lg mb-6 sm:mb-8 max-w-xl mx-auto lg:mx-0">
-                    Skip the back-and-forth emails. Use our interactive project estimator to get an instant, rough calculation of your project cost and timeline.
+                    Choose your service to estimate project costs and timelines or request a tailored quote.
                 </p>
                 
                 <div class="flex justify-center lg:justify-start">

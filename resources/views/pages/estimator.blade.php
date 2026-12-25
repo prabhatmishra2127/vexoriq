@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Get an Instant Project Estimate | Trixoiq')
-@section('meta_description', 'Answer a few simple questions to instantly calculate a rough cost and timeline for your custom website, software, or web application project.')
+@section('meta_description', 'Estimate website, CRM or school management projects, or request a tailored quote for SEO, app development or website optimization.')
 
 @section('content')
 <div class="pt-24 sm:pt-32 pb-16 sm:pb-20 bg-gray-50 dark:bg-slate-900 min-h-screen transition-colors duration-200">
@@ -12,7 +12,7 @@
                 Get an Instant <span class="text-blue-600 dark:text-blue-400">Project Estimate</span>
             </h1>
             <p class="text-base sm:text-xl text-gray-500 dark:text-gray-400 transition-colors">
-                Answer a few questions and receive a rough project cost estimate instantly.
+                Choose a service for an instant estimate or a tailored quote based on your requirements.
             </p>
         </div>
 
@@ -34,7 +34,7 @@
                     
                     <!-- Step 1 -->
                     <div x-show="step === 1" x-transition:enter="transition ease-out duration-300" x-transition:enter-start="opacity-0 translate-x-4" x-transition:enter-end="opacity-100 translate-x-0">
-                        <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6">1. What type of project are you building?</h2>
+                        <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6">1. Which service do you need?</h2>
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                             <template x-for="option in projectTypes" :key="option.value">
                                 <label class="relative flex cursor-pointer rounded-lg border bg-white dark:bg-slate-700 p-4 shadow-sm focus:outline-none transition-colors" 
@@ -162,7 +162,7 @@
                             &larr; Back
                         </button>
                         <button type="button" @click="nextStep()" class="px-6 py-2 rounded-full bg-blue-600 text-white text-sm font-medium hover:bg-blue-700 transition-colors shadow-sm disabled:opacity-50" :disabled="!canProceed()">
-                            <span x-text="step === 7 ? 'Calculate Estimate' : 'Next Step'"></span>
+                            <span x-text="selectedService?.quoteUrl ? 'Get a Quote' : step === 7 ? 'Calculate Estimate' : 'Next Step'"></span>
                         </button>
                     </div>
 
@@ -193,7 +193,7 @@
                         
                         <form action="{{ route('contact.submit') }}" method="POST" class="max-w-xl mx-auto space-y-6">
                             @csrf
-                            <input type="hidden" name="project_type" :value="form.projectType">
+                            <input type="hidden" name="project_type" :value="selectedService?.label">
                             <input type="hidden" name="budget" :value="'₹' + estimateRange.min + ' - ₹' + estimateRange.max">
                             <input type="hidden" name="timeline" :value="estimateTimeline">
                             <input type="hidden" name="message" :value="generateLeadMessage()">
@@ -256,17 +256,14 @@ function estimatorData() {
         },
         
         projectTypes: [
-            { value: 'landing-page', label: 'Landing Page', basePrice: 15000, weeks: 1 },
-            { value: 'business-website', label: 'Business Website', basePrice: 30000, weeks: 2 },
-            { value: 'portfolio', label: 'Portfolio Website', basePrice: 20000, weeks: 2 },
-            { value: 'e-commerce', label: 'E-Commerce Website', basePrice: 60000, weeks: 4 },
-            { value: 'school-management', label: 'School Management System', basePrice: 80000, weeks: 6 },
-            { value: 'crm', label: 'CRM System', basePrice: 75000, weeks: 5 },
-            { value: 'erp', label: 'ERP Solution', basePrice: 150000, weeks: 10 },
-            { value: 'saas', label: 'SaaS Product', basePrice: 120000, weeks: 8 },
-            { value: 'custom-app', label: 'Custom Web Application', basePrice: 60000, weeks: 4 }
+            @foreach(config('offerings') as $key => $service)
+                @js(['value' => $key, 'label' => $service['title']] + ($service['estimate'] ?? ['quoteUrl' => route('contact', ['service' => $key])])),
+            @endforeach
         ],
-        
+
+        get selectedService() {
+            return this.projectTypes.find(option => option.value === this.form.projectType);
+        },
         pageCount: [
             { value: '1-5', label: '1 - 5 Pages', add: 0, weeksAdd: 0 },
             { value: '5-10', label: '5 - 10 Pages', add: 10000, weeksAdd: 1 },
@@ -303,6 +300,10 @@ function estimatorData() {
         },
         
         nextStep() {
+            if (this.selectedService?.quoteUrl) {
+                window.location.assign(this.selectedService.quoteUrl);
+                return;
+            }
             if (this.step < 7) {
                 this.step++;
             } else {

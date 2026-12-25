@@ -61,12 +61,9 @@
 <section class="py-16 sm:py-20 bg-white dark:bg-slate-950 transition-colors duration-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 class="text-2xl sm:text-3xl font-bold font-manrope text-slate-800 dark:text-white mb-10 sm:mb-12">Our Expertise</h2>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 text-left">
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 text-left">
             @php
-                $expertises = [
-                    'Business Websites', 'Custom Software', 'School Systems', 'CRM Systems',
-                    'ERP Solutions', 'SaaS Platforms', 'Admin Dashboards', 'Database Architecture'
-                ];
+                $expertises = array_column(config('offerings'), 'title');
             @endphp
             @foreach($expertises as $expertise)
             <div class="p-5 sm:p-6 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700 font-semibold text-sm sm:text-base text-slate-700 dark:text-slate-200 hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors duration-300">

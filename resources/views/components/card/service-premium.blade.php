@@ -15,8 +15,8 @@
     <!-- Inner Card Content -->
     <div class="relative h-full bg-white dark:bg-slate-800 rounded-[15px] sm:rounded-[23px] p-6 sm:p-8 flex flex-col z-10 overflow-hidden transition-colors duration-200">
         <!-- Subtle background pattern -->
-        <div class="absolute top-0 right-0 -translate-y-4 translate-x-4 opacity-5 dark:opacity-10 group-hover:opacity-10 transition-opacity duration-500">
-            <svg class="w-24 h-24 sm:w-32 sm:h-32" fill="currentColor" viewBox="0 0 24 24">{!! $icon ?? '<circle cx="12" cy="12" r="10"></circle>' !!}</svg>
+        <div class="absolute top-4 right-4 pointer-events-none opacity-5 dark:opacity-10 group-hover:opacity-10 transition-opacity duration-500">
+            <svg class="w-16 h-16" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">{!! $icon ?? '<circle cx="12" cy="12" r="10"></circle>' !!}</svg>
         </div>
 
         <div class="w-12 h-12 sm:w-14 sm:h-14 bg-slate-50 dark:bg-slate-700/50 text-primary rounded-xl flex items-center justify-center mb-6 sm:mb-8 group-hover:scale-110 group-hover:bg-primary/10 transition-all duration-300 shadow-sm">

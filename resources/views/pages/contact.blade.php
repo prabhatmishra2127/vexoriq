@@ -147,13 +147,9 @@
                                 <label for="project_type" class="block text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Project Type</label>
                                 <select name="project_type" id="project_type" class="w-full rounded-lg border-slate-300 dark:border-slate-700 dark:bg-slate-800 dark:text-white focus:border-primary focus:ring focus:ring-primary/20 shadow-sm transition-shadow">
                                     <option value="">Select project type</option>
-                                    <option value="Business Website" @if(old('project_type') == 'Business Website') selected @endif>Business Website</option>
-                                    <option value="E-Commerce" @if(old('project_type') == 'E-Commerce') selected @endif>E-Commerce</option>
-                                    <option value="CRM" @if(old('project_type') == 'CRM') selected @endif>CRM</option>
-                                    <option value="ERP" @if(old('project_type') == 'ERP') selected @endif>ERP</option>
-                                    <option value="School System" @if(old('project_type') == 'School System') selected @endif>School System</option>
-                                    <option value="SaaS Product" @if(old('project_type') == 'SaaS Product') selected @endif>SaaS Product</option>
-                                    <option value="Custom Application" @if(old('project_type') == 'Custom Application') selected @endif>Custom Application</option>
+                                    @foreach(config('offerings') as $key => $service)
+                                        <option value="{{ $service['title'] }}" @selected(old('project_type', $selectedService ?? null) === $service['title'])>{{ $service['title'] }}</option>
+                                    @endforeach
                                 </select>
                                 @error('project_type') <p class="mt-1 text-sm text-red-500">{{ $message }}</p> @enderror
                             </div>

@@ -1,13 +1,13 @@
 @extends('layouts.app')
 
-@section('title', 'Premium Business Website Development | Trixoiq')
+@section('title', 'Website Development | Trixoiq')
 @section('meta_description', 'High-conversion, custom business websites designed to generate leads and showcase your brand authority. Fast, secure, and mobile-optimized.')
 
 @section('content')
 <div class="pt-24 sm:pt-32 pb-16 sm:pb-20 bg-slate-50 dark:bg-slate-900 min-h-screen transition-colors duration-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        @include('pages.services.partials.breadcrumb', ['current' => 'Business Websites'])
+        @include('pages.services.partials.breadcrumb', ['current' => 'Website Development'])
 
         <!-- Hero Section -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center mb-20">
@@ -22,7 +22,7 @@
                     Your website is your 24/7 salesperson. We build custom, lightning-fast business websites that establish authority and drive measurable results.
                 </p>
                 <div class="flex flex-wrap gap-4">
-                    <a href="{{ route('contact') }}" class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-white font-semibold hover:bg-blue-700 transition-colors shadow-lg">
+                    <a href="{{ route('contact', ['service' => 'business-website']) }}" class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-white font-semibold hover:bg-blue-700 transition-colors shadow-lg">
                         Get a Website Proposal
                     </a>
                     <a href="{{ route('portfolio') }}" class="inline-flex items-center justify-center px-8 py-3 rounded-full bg-white dark:bg-slate-800 text-dark dark:text-white border border-slate-200 dark:border-slate-700 font-semibold hover:border-primary hover:text-primary transition-colors shadow-sm">

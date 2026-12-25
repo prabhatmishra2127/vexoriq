@@ -17,7 +17,7 @@
                     </span>
                 </a>
                 <p class="text-slate-400 text-xs sm:text-sm mt-2 max-w-sm leading-relaxed">
-                    High-impact websites, CRM, ERP, and bespoke software solutions built for business growth.
+                    Website and app development, SEO, CRM, school management and website optimization.
                 </p>
             </div>
 
@@ -57,13 +57,9 @@
                 </h4>
                 <ul class="space-y-1.5 text-xs sm:text-sm text-slate-400">
                     <li><a href="{{ route('services.index') }}" class="hover:text-blue-400 transition-colors font-medium text-slate-300">All Services</a></li>
-                    <li><a href="{{ route('services.business-website') }}" class="hover:text-blue-400 transition-colors">Corporate Websites</a></li>
-                    <li><a href="{{ route('services.school-management') }}" class="hover:text-blue-400 transition-colors">School Management</a></li>
-                    <li><a href="{{ route('services.crm') }}" class="hover:text-blue-400 transition-colors">Custom CRM Systems</a></li>
-                    <li><a href="{{ route('services.erp') }}" class="hover:text-blue-400 transition-colors">ERP Solutions</a></li>
-                    <li><a href="{{ route('services.saas') }}" class="hover:text-blue-400 transition-colors">SaaS Development</a></li>
-                    <li><a href="{{ route('services.website-optimization') }}" class="hover:text-blue-400 transition-colors">Website Optimization</a></li>
-                    <li><a href="{{ route('services.laravel') }}" class="hover:text-blue-400 transition-colors">Laravel Web Apps</a></li>
+                    @foreach(config('offerings') as $service)
+                        <li><a href="{{ route($service['route']) }}" class="hover:text-blue-400 transition-colors">{{ $service['title'] }}</a></li>
+                    @endforeach
                 </ul>
             </div>
 
